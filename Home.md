@@ -1,5 +1,3 @@
-# :rocket: WET React Project Template
-
 :warning: This project is early stages of development. We are working hard to implement more features. :warning:
 
 ## Introduction
